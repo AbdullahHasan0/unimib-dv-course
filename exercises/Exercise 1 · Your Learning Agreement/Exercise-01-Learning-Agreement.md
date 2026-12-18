@@ -13,7 +13,6 @@ I plan to use ChatGPT to explore options and help with code for my study of the 
 
 | Tool | Phase | Task | Level |
 | --- | --- | --- | --- |
-| ChatGPT | Using AI · Exercise 1 | Help me fill in this personal statement. I am responsible for each choice. | Allowed |
 | ChatGPT | Find | Suggest sources and background information that I can verify against ILOSTAT documentation. | Allowed |
 | ChatGPT | Clean | Explain errors and how tools work. | Encouraged |
 | ChatGPT | Clean | Suggest cleaning steps or code. I will compare the data before and after each change. | Allowed |
