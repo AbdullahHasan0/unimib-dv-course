@@ -1,0 +1,25 @@
+Size,Barrier,Value
+Small (10-49),Lack of relevant expertise,70.87
+Small (10-49),Lack of clarity about the legal consequences,54.79
+Small (10-49),Concerns regarding violation of data protection and privacy,52.49
+Small (10-49),Difficulties with availability or quality of the necessary data,43.66
+Small (10-49),"Incompatibility with existing equipment, software or systems",41.69
+Small (10-49),The costs seem too high,38.82
+Small (10-49),Ethical considerations,25.31
+Small (10-49),Artificial Intelligence technologies are not useful for Enterprise,19.22
+Medium (50-249),Lack of relevant expertise,69.18
+Medium (50-249),Lack of clarity about the legal consequences,49.41
+Medium (50-249),Concerns regarding violation of data protection and privacy,52.32
+Medium (50-249),Difficulties with availability or quality of the necessary data,42.83
+Medium (50-249),"Incompatibility with existing equipment, software or systems",41.98
+Medium (50-249),The costs seem too high,37.32
+Medium (50-249),Ethical considerations,22.7
+Medium (50-249),Artificial Intelligence technologies are not useful for Enterprise,13.76
+Large (250+),Lack of relevant expertise,65.11
+Large (250+),Lack of clarity about the legal consequences,51.22
+Large (250+),Concerns regarding violation of data protection and privacy,58.76
+Large (250+),Difficulties with availability or quality of the necessary data,43.81
+Large (250+),"Incompatibility with existing equipment, software or systems",37.99
+Large (250+),The costs seem too high,34.78
+Large (250+),Ethical considerations,21.2
+Large (250+),Artificial Intelligence technologies are not useful for Enterprise,9.77

@@ -8,6 +8,7 @@ Data Visualization 2026/27 · The European AI Divide
 | 02 · Present · 21 December 2026 | ChatGPT · Allowed · Structure the AI index and count prompts from exported chats. | “should we also have to add this in AI-Index ? AI helping me maintaining the AI-Index ?” · Ongoing, final count pending. | **Accepted.** I kept the structure because it matched the five fields in Module 2 (M2.06). I independently counted 1 initial prompt and 17 follow-ups in the Exercise 4 export, confirming 18 prompts in total. | Pending export of the index discussion. |
 | 03 · Find · 21 December 2026 | ChatGPT · Allowed · Locate and check quality documentation for Exercise 5 on Eurostat’s isoc_eb_ai dataset. | [Opening prompt](#exercise-5-opening-prompt) · 6 prompts including 5 follow-ups. | **Modified.** I reviewed Eurostat’s survey metadata and the Czech Statistical Office’s 2025 national report. I clarified that the threshold triggers additional reporting and that a risk of bias does not establish actual bias. | [Find Quality Sources](./Find%20Quality%20Sources.md) |
 | 04 · Analyze / Present · 21–22 December 2026 | ChatGPT · Allowed · Compare Eurostat and Czech quality documents for Exercise 5, then draft and format the PDF from my responses. | [Opening prompt](#exercise-5-comparison-prompt) · 14 prompts including 13 follow-ups. Final request “yes please generate me the final comparison report” | **Modified.** I checked claims against the source documents and chose Eurostat for its EU coverage. I removed the unsupported 1–2 percentage point threshold and limited the 2022 statement to this series. I independently verified the 14 prompts and reviewed the final PDF. | [Compare Data Quality Documents](./Compare%20Data%20Quality%20Documents.md) |
+| 05 · Visualize / Present · 22–27 December 2026 | ChatGPT · Encouraged for chart alternatives and critique. Allowed for Python chart code, layout and structuring the Exercise 7 testing log. | [Opening prompt](#exercise-7-opening-prompt) · I counted 49 user messages, including the opening prompt and 48 follow-ups with uploads counted. | **Modified.** I verified all four retained charts against my filtered datasets and reviewed the testing log, then edited it to link the graphs. I chose selective map labels to avoid overlap and selected Matplotlib for the 8 × 3 heatmap. I checked the order of all eight barriers against Eurostat’s 2025 EU-27 aggregate for enterprises with 10+ persons employed. | [Chart Alternatives](./Chart%20Alternatives.md) |
 
 ## Exercise 4 opening prompt
 
@@ -225,3 +226,7 @@ Important constraints:\
 \
 Work through the phases interactively, one phase at a time.
 ```
+
+## Exercise 7 opening prompt
+
+> Suggest alternative chart types for each of my four research questions. Explain their strengths and weaknesses. Do not make the final selection or justify my choices for me.
