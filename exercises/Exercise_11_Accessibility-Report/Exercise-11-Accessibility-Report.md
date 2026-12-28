@@ -148,7 +148,7 @@ Each row contains three circular markers representing small enterprises (10–49
 
 Horizontal grey lines connect the markers to illustrate the range of reported adoption rates within each country. The EU-27 aggregate is included as a separate reference row.
 
-**Verified EU-27 values for the reference row** — Small 17.01%, medium 30.40%, large 55.03%.
+**Verified EU-27 values for the reference row** — Small 17.00%, medium 30.36%, large 55.03%.
 
 ### Decisions and remaining limitations
 
